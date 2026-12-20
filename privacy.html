@@ -8,8 +8,8 @@
 <p>Pet Quiz Shorts Uploader ("the tool") is a private tool used only by the owner of the YouTube channels
 「喵喵選對了嗎」 and 「汪汪選對了嗎 Woof or Wrong」 to upload their own videos.</p>
 <h2>Data we access</h2>
-<p>With the owner's permission through Google OAuth, the tool uses the YouTube Data API to upload videos
-(scope youtube.upload) and to read the owner's own channel name and ID (scope youtube.readonly).</p>
+<p>With the owner's permission through Google OAuth, the tool uses the YouTube Data API only to upload the owner's own
+videos (scope youtube.upload only). It does not read, list, or modify any other YouTube data.</p>
 <h2>How data is used and stored</h2>
 <p>OAuth tokens are stored privately and used only to upload the owner's videos to the owner's channels.
 No data is sold, shared with third parties, or used for advertising. The tool does not collect data from
