@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer"><title>Authorization code</title>
+<style>body{font-family:system-ui,sans-serif;max-width:680px;margin:40px auto;padding:0 16px}code{word-break:break-all;font-size:18px}</style></head>
+<body><h1>Authorization</h1><p id="msg">Reading…</p><p><code id="code"></code></p>
+<script>
+// Shows the one-time OAuth code locally in the page so the owner's uploader can exchange it.
+// Nothing is sent anywhere; the code is useless without the owner's private client secret.
+var q=new URLSearchParams(location.search);
+document.getElementById('msg').textContent=q.get('error')?('Error: '+q.get('error')):(q.get('code')?'Code (state='+(q.get('state')||'')+'):':'No code.');
+document.getElementById('code').textContent=q.get('code')||'';
+</script></body></html>
